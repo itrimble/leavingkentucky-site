@@ -1,0 +1,18 @@
+project = "leaving-kentucky"
+version = "0.0.0"
+release_date = "2026-12-06"
+lifecycle = "development"
+notes = "Staged page. It is public but noindexed, and it must stay that way until the game is on the App Store. Launch flips this to lifecycle = \"live\" and removes the noindex meta tag."
+
+[deployment]
+staging_url = "https://leavingkentucky.remnantsecurity.com/"
+production_url = "https://leavingkentucky.remnantsecurity.com/"
+staging_branch = "main"
+production_branch = "main"
+
+[surfaces.github_pages]
+required = true
+path = "index.html"
+markers = ["Leaving Kentucky", "In development"]
+noindex = true
+min_bytes = 2000

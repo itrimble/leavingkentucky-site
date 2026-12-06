@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  surface:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release surface gate
+        uses: itrimble/surface-gate-action@v1.2.0
+        with:
+          manifest: release-surfaces.toml
