@@ -8,7 +8,17 @@
   <meta name="description" content="An offline family road-survival game. Balance supplies, relationships, and hard choices on the road from eastern Kentucky to Detroit.">
   <link rel="icon" href="/assets/app-icon.png">
   <link rel="stylesheet" href="/styles.css">
-  <style>:root{ --accent: #E9811C; }</style>
+  <style>:root{ --accent: #E9811C; }
+  .status { display:inline-flex; align-items:center; gap:8px; padding:6px 12px; border-radius:999px;
+    background: color-mix(in srgb, var(--accent) 14%, var(--panel)); color: var(--accent);
+    border:1px solid color-mix(in srgb, var(--accent) 35%, var(--border)); font-size:.76rem;
+    font-weight:650; text-transform:uppercase; letter-spacing:.08em; margin-bottom:14px; }
+  .status::before { content:""; width:7px; height:7px; border-radius:50%; background: var(--accent); }
+  .hero-media { margin: 34px 0 0; }
+  .hero-media video { display:block; width:100%; border-radius: var(--radius); border:1px solid var(--border);
+    box-shadow: var(--shadow); background:#0b1020; }
+  .hero-media figcaption { color: var(--muted); font-size:.86rem; margin-top:10px; }
+  </style>
   <meta property="og:title" content="Leaving Kentucky — A family road-survival story">
   <meta property="og:description" content="Guide a family from eastern Kentucky to Detroit. Food, fuel, the car, and each other all have to last.">
   <meta property="og:image" content="https://leavingkentucky.remnantsecurity.com/assets/journey.png">
@@ -28,6 +38,7 @@
   </div></nav>
 
   <header class="hero"><div class="wrap">
+    <span class="status">In development</span><br>
     <span class="eyebrow">iPhone, iPad, Mac, and Apple TV · Road survival</span>
     <h1>A tired car. A family.<br>A reason to keep going.</h1>
     <p class="lead">Guide your family from eastern Kentucky to Detroit. Decide what to carry, where to stop, and what you can afford to leave behind.</p>
@@ -35,6 +46,14 @@
       <a class="button primary" href="/features.html">How the journey works</a>
       <a class="button secondary" href="/pricing.html">Availability</a>
     </div>
+    <figure class="hero-media">
+      <video controls autoplay muted loop playsinline preload="metadata" poster="/assets/hero-loop-poster.jpg"
+        aria-label="Three screens from the current Leaving Kentucky build: the daily choice screen, a family moment, and the route map">
+        <source src="/assets/hero-loop.mp4" type="video/mp4">
+        <a href="/assets/hero-loop.mp4">Watch the build loop</a>
+      </video>
+      <figcaption>Three captures from the current iPhone build, turning on 6 December 2026. The game is in development and is not on the App Store yet.</figcaption>
+    </figure>
   </div></header>
 
   <section><div class="wrap">
