@@ -1,0 +1,69 @@
+project = "leaving-kentucky"
+title = "Leaving Kentucky"
+tagline = "A family road-survival story"
+lifecycle = "development"
+output_dir = "."
+accent = "#E9811C"
+background = "#120E0A"
+text = "#F5EFE6"
+font = "/System/Library/Fonts/Helvetica.ttc"
+music = "../preview-road.mp3"
+music_db = -9
+poster_at = 9
+fps = 30
+
+[formats.landscape]
+width = 1920
+height = 1080
+
+[formats.portrait]
+width = 1080
+height = 1920
+
+[formats.square]
+width = 1080
+height = 1080
+
+[[scenes]]
+kind = "card"
+duration = 4
+title = "Leaving Kentucky"
+subtitle = "A family road-survival story"
+
+[[scenes]]
+kind = "clip"
+duration = 8
+source = "source-gameplay.mp4"
+start = 4
+caption = "Choose how to spend the day."
+
+[[scenes]]
+kind = "clip"
+duration = 6
+source = "source-gameplay.mp4"
+start = 15
+caption = "Every stop asks for something."
+
+[[scenes]]
+kind = "clip"
+duration = 4
+source = "../journey.png"
+caption = "Food, fuel, and the car all compete."
+
+[[scenes]]
+kind = "clip"
+duration = 4
+source = "../family.png"
+caption = "Choices come back around."
+
+[[scenes]]
+kind = "clip"
+duration = 4
+source = "../route.png"
+caption = "Find another road out."
+
+[[scenes]]
+kind = "card"
+duration = 6
+title = "In development"
+subtitle = "Follow the build at leavingkentucky.remnantsecurity.com"

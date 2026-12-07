@@ -16,3 +16,11 @@ path = "index.html"
 markers = ["Leaving Kentucky", "In development"]
 noindex = true
 min_bytes = 2000
+
+[surfaces.trailer]
+required = true
+directory = "assets/trailer"
+formats = ["landscape", "portrait", "square"]
+min_seconds = 20
+max_seconds = 90
+notes = "Teaser rendered from the real build. The end card says In development."

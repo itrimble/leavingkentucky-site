@@ -27,6 +27,10 @@ marker disappears.
 - `assets/hero-loop.mp4` and `assets/hero-loop-poster.jpg` are the launch hero.
   `assets/make-hero.sh` regenerates them from `journey.png`, `family.png`, and
   `route.png`, so a newer build only needs those three captures replaced.
+- `assets/trailer/landscape.mp4`, `portrait.mp4`, and `square.mp4` are the
+  launch teaser. `assets/trailer/trailer.toml` regenerates all three from the
+  stored gameplay source and captures; change the end card from "In development"
+  to the live store link at launch.
 - The three screenshots and `assets/preview-road.mp3` are already approved for
   the page and social posts.
 

@@ -1,0 +1,80 @@
+{
+  "project": "leaving-kentucky",
+  "title": "Leaving Kentucky",
+  "lifecycle": "development",
+  "generated_at": "2026-12-07T00:19:22Z",
+  "captions": [
+    "Leaving Kentucky",
+    "A family road-survival story",
+    "Choose how to spend the day.",
+    "Every stop asks for something.",
+    "Food, fuel, and the car all compete.",
+    "Choices come back around.",
+    "Find another road out.",
+    "In development",
+    "Follow the build at leavingkentucky.remnantsecurity.com"
+  ],
+  "scenes": [
+    {
+      "kind": "card",
+      "seconds": 4.0,
+      "caption": ""
+    },
+    {
+      "kind": "clip",
+      "seconds": 8.0,
+      "caption": "Choose how to spend the day."
+    },
+    {
+      "kind": "clip",
+      "seconds": 6.0,
+      "caption": "Every stop asks for something."
+    },
+    {
+      "kind": "clip",
+      "seconds": 4.0,
+      "caption": "Food, fuel, and the car all compete."
+    },
+    {
+      "kind": "clip",
+      "seconds": 4.0,
+      "caption": "Choices come back around."
+    },
+    {
+      "kind": "clip",
+      "seconds": 4.0,
+      "caption": "Find another road out."
+    },
+    {
+      "kind": "card",
+      "seconds": 6.0,
+      "caption": ""
+    }
+  ],
+  "formats": {
+    "landscape": {
+      "file": "landscape.mp4",
+      "poster": "landscape-poster.jpg",
+      "width": 1920,
+      "height": 1080,
+      "seconds": 32.4,
+      "sha256": "de0d03422d2e255ad632b0935bcf73d17fe683d3418f3564a8f77237b4294251"
+    },
+    "portrait": {
+      "file": "portrait.mp4",
+      "poster": "portrait-poster.jpg",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 32.4,
+      "sha256": "9f69b3b26ffb88ab350d1561edd8832ba0d77f1c6bc9e6aefedfd34cad601ff5"
+    },
+    "square": {
+      "file": "square.mp4",
+      "poster": "square-poster.jpg",
+      "width": 1080,
+      "height": 1080,
+      "seconds": 32.4,
+      "sha256": "972ccd371701af83981e17f61294580b60910c89ccc2f1d0930a44a5e29e40c9"
+    }
+  }
+}
