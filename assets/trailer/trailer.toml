@@ -8,7 +8,7 @@ background = "#120E0A"
 text = "#F5EFE6"
 font = "/System/Library/Fonts/Helvetica.ttc"
 music = "../preview-road.mp3"
-music_db = -9
+music_db = -3
 poster_at = 9
 fps = 30
 

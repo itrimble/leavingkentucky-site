@@ -2,7 +2,7 @@
   "project": "leaving-kentucky",
   "title": "Leaving Kentucky",
   "lifecycle": "development",
-  "generated_at": "2026-12-07T00:19:22Z",
+  "generated_at": "2026-12-07T00:25:20Z",
   "captions": [
     "Leaving Kentucky",
     "A family road-survival story",
@@ -58,7 +58,7 @@
       "width": 1920,
       "height": 1080,
       "seconds": 32.4,
-      "sha256": "de0d03422d2e255ad632b0935bcf73d17fe683d3418f3564a8f77237b4294251"
+      "sha256": "7815e7abd015c80a6e40fad19c1ce572a6e9f83c4cc3972c1e93c1d972dfe96f"
     },
     "portrait": {
       "file": "portrait.mp4",
@@ -66,7 +66,7 @@
       "width": 1080,
       "height": 1920,
       "seconds": 32.4,
-      "sha256": "9f69b3b26ffb88ab350d1561edd8832ba0d77f1c6bc9e6aefedfd34cad601ff5"
+      "sha256": "4d29bb4ef9d86a35e60706ef1e3cde9d12fc38d2d965c9afe9600e9560995230"
     },
     "square": {
       "file": "square.mp4",
@@ -74,7 +74,7 @@
       "width": 1080,
       "height": 1080,
       "seconds": 32.4,
-      "sha256": "972ccd371701af83981e17f61294580b60910c89ccc2f1d0930a44a5e29e40c9"
+      "sha256": "7a2a487fa3218938fdd94f32df9eb85d83d5651b39a519c385751daa6c4f01aa"
     }
   }
 }
